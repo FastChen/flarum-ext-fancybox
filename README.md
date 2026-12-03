@@ -1,4 +1,4 @@
-# Fancybox v6 for flarum 1.x
+# Fancybox v6 for flarum 2.x
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/FastChen/flarum-ext-fancybox/blob/1.x/LICENSE) [![Latest Stable Version](https://img.shields.io/packagist/v/fastchen/flarum-fancybox.svg)](https://packagist.org/packages/fastchen/flarum-fancybox) [![Total Downloads](https://img.shields.io/packagist/dt/fastchen/flarum-fancybox.svg)](https://packagist.org/packages/fastchen/flarum-fancybox)
 
