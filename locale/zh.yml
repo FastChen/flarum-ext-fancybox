@@ -1,4 +1,8 @@
 fastchen-fancybox:
+  # For more details on the format
+  # Checkout https://docs.flarum.org/2.x/extend/i18n/#appendix-a-standard-key-format
+  admin:
+
   forum:
     fancybox:
       prev: "上一张"
@@ -15,4 +19,4 @@ fastchen-fancybox:
       toggle_fullscreen: "切换全屏"
       toggle_thumbs: "切换缩略图"
       close: "关闭"
-      image_error: "此图片加载失败。 <br> 请稍后再试。"
+      image_error: "此图片加载失败。 \n请稍后再试。"

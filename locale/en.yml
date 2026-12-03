@@ -1,4 +1,8 @@
 fastchen-fancybox:
+  # For more details on the format
+  # Checkout https://docs.flarum.org/2.x/extend/i18n/#appendix-a-standard-key-format
+  admin:
+
   forum:
     fancybox:
       prev: "Previous"
@@ -15,4 +19,4 @@ fastchen-fancybox:
       toggle_fullscreen: "Toggle fullscreen mode"
       toggle_thumbs: "Toggle thumbnails"
       close: "Close"
-      image_error: "This image couldn't be loaded. <br> Please try again later."
+      image_error: "This image couldn't be loaded. \n Please try again later."
